@@ -12,7 +12,7 @@ Static site for themedicalmarketing.agency. Everything in this folder is what ge
 7. IndexNow (Bing and others) runs by itself after each push. To send every page once: Actions > IndexNow > Run workflow.
 
 ## Search engines
-962 of 965 pages are open to search engines, including every city and city + service page. New posts live in `_dev/posts_YYYY_MM.py`.
+991 of 994 pages are open to search engines, including every city and city + service page. New posts live in `_dev/posts_YYYY_MM.py`.
 
 ## Before launch
 Have an attorney read the privacy and terms pages. Check the city pages for places you know.
