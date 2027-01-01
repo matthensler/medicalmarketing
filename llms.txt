@@ -1,0 +1,61 @@
+# Medical Marketing
+
+> A medical marketing agency helps practices, clinics and specialist groups reach patients who need their care. The work usually covers healthcare SEO, accessible clinic websites, physician-reviewed content, careful advertising, reviews and referral outreach, planned around appointment capacity and patient privacy.
+
+Medical Marketing helps practices and clinics reach the right patients with healthcare SEO, accessible websites, physician-reviewed content, careful ads, reviews and referral outreach. Part of Playbook Group. Works remotely across the United States; no local offices.
+
+Contact: hello@playbookgroup.net
+Case studies and results: https://themedicalmarketing.agency/case-studies/
+
+## Services
+- [Healthcare SEO](https://themedicalmarketing.agency/services/healthcare-seo/): Healthcare SEO helps patients find your practice when they search for a symptom, a condition, a specialty or a nearby doctor. Health content is held to a high standard, so named clinical reviewers and accurate information matter.
+- [Clinic website design](https://themedicalmarketing.agency/services/clinic-websites/): A clinic website should let anyone find a provider, check insurance and book or call in a few taps. It should also work for people using a screen reader, a keyboard or large type.
+- [Digital advertising for medical practices](https://themedicalmarketing.agency/services/digital-advertising/): Digital advertising brings in patients for visits you have room for. In healthcare it needs extra care with targeting, tracking tools and claims.
+- [Physician content marketing](https://themedicalmarketing.agency/services/physician-content/): Physician content turns what your clinicians explain every day into pages, videos and talks. It helps patients prepare and shows other doctors how you think.
+- [Physician referral marketing](https://themedicalmarketing.agency/services/referral-marketing/): Referral marketing builds and keeps relationships with the doctors, therapists and coordinators who send you patients. It makes referring simple and closes the loop afterward.
+- [Reputation management for medical practices](https://themedicalmarketing.agency/services/reputation/): Reputation work helps patients share their experience and helps your team respond without breaking privacy. It also shows you what the waiting room is really like.
+- [Medical website accessibility](https://themedicalmarketing.agency/services/accessibility/): Accessibility work finds and fixes what stops people from using your website: contrast, keyboard traps, missing labels, unclear forms and PDFs. It helps older patients, disabled patients and everyone on a cracked phone.
+
+## Who We Help
+- [Primary care](https://themedicalmarketing.agency/who-we-help/primary-care/): Family and internal medicine
+- [Specialty practices](https://themedicalmarketing.agency/who-we-help/specialists/): Orthopedics, cardiology, GI and more
+- [Urgent care](https://themedicalmarketing.agency/who-we-help/urgent-care/): Walk-in and same-day visits
+- [Behavioral health](https://themedicalmarketing.agency/who-we-help/behavioral-health/): Therapy, psychiatry and counseling
+- [Physical therapy and rehab](https://themedicalmarketing.agency/who-we-help/physical-therapy/): Recovery, sport and mobility
+- [Multi-site medical groups](https://themedicalmarketing.agency/who-we-help/multi-site-groups/): Many providers, many doors
+
+## Tools
+- [Practice capacity marketing calculator](https://themedicalmarketing.agency/tools/practice-capacity-marketing-calculator/): Work out how many inquiries fill the visits you have open.
+- [Patient access checklist](https://themedicalmarketing.agency/tools/patient-access-checklist/): Twelve checks on how easily patients can find and use your practice.
+
+## Articles
+- [Medical website accessibility: a practical start](https://themedicalmarketing.agency/blog/medical-website-accessibility/): Try to book a visit using only your keyboard, then with your phone’s text at the largest size. You will find the biggest problems in ten minutes.
+- [How patients find a doctor](https://themedicalmarketing.agency/blog/physician-practice-discovery/): Most start with a symptom or a recommendation, then check insurance, distance, reviews and how soon they can be seen.
+- [How to plan marketing around your capacity](https://themedicalmarketing.agency/blog/plan-around-capacity/): Market the visits you have room for. Anything else buys a longer waitlist.
+- [Writing about health in plain language](https://themedicalmarketing.agency/blog/plain-language/): Use everyday words, short sentences and one idea at a time. Then ask a patient to tell you what it said.
+- [How to build physician referrals that last](https://themedicalmarketing.agency/blog/referrals-that-last/): See their patients quickly, send a clear note back, and give them one number that works.
+
+## Questions
+- What does Medical Marketing do? Medical Marketing helps practices and clinics reach the right patients with healthcare SEO, accessible websites, physician-reviewed content, careful ads, reviews and referral outreach.
+- Do you handle patient information? No. Our forms and tools never ask for health details, and we ask you not to send them.
+- Do you check legal and privacy rules? We plan with them in mind. Your privacy officer and attorney make the decisions.
+- Do you work in my city? Yes, if you are in the United States. We work remotely with medical practices and do not pretend to have local offices.
+- How much does it cost? It depends on what needs doing. Tell us what you want to change and we will come back with a clear scope and price.
+- Who owns the website and accounts? You do. Your domain, listings, ad accounts and data stay in your name.
+- Can you guarantee first place? No, and be careful of anyone who does. We can make you easier to find and easier to trust.
+- Who writes the medical content? Writers draft it. Your clinicians review and approve it before it goes live.
+- Do medical websites need to be accessible? Many healthcare organizations have legal duties. Ask your counsel which apply. We design to WCAG guidelines either way.
+- Do you handle patient data? No. We keep marketing forms free of health questions and link to your secure systems.
+- Can we use tracking pixels? This needs a careful answer from your privacy officer. We can run campaigns with limited tracking.
+- Can we target people with a condition? Platforms restrict it, and we would not want to. We target searches and places.
+- How much time does it take our doctors? About an hour a month for one or two pieces, including review.
+- Is it medical advice? No. It is general education, and we say so on the page.
+- Can we pay for referrals? No, and gifts are restricted too. Speak with your healthcare attorney about what is allowed.
+- What do referrers want? Fast appointments, clear notes back and a person who answers.
+- Can we respond to a false review? Yes, in general terms. Never confirm someone is a patient.
+- Can we offer something for reviews? No. Google does not allow it, and healthcare has rules of its own.
+- Is an overlay enough? Usually not. The underlying pages still need fixing.
+- How often should we check? After each major change and at least once a year.
+
+## Locations
+- [All 116 cities](https://themedicalmarketing.agency/locations/)

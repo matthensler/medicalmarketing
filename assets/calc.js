@@ -1,0 +1,1 @@
+window.CALC={o:{a:['num',function({open,rate,cost}){return Math.ceil(open/(rate/100))}],b:['usd',function({open,rate,cost}){return Math.ceil(open/(rate/100))*cost}],c:['usd',function({open,rate,cost}){return Math.ceil(open/(rate/100))*cost*52/12}],d:['usd',function({open,rate,cost}){return cost/(rate/100)}]},share:"{a} inquiries a week to fill open visits"};
