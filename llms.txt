@@ -29,6 +29,7 @@ Case studies and results: https://themedicalmarketing.agency/case-studies/
 - [Patient access checklist](https://themedicalmarketing.agency/tools/patient-access-checklist/): Twelve checks on how easily patients can find and use your practice.
 
 ## Articles
+- [Does a medical practice need online scheduling?](https://themedicalmarketing.agency/blog/online-scheduling-for-clinics/): For routine visits, it usually helps. Patients can book at night and your phones get quieter. Begin with two or three simple visit types and keep complicated ones on the phone.
 - [Medical website accessibility: a practical start](https://themedicalmarketing.agency/blog/medical-website-accessibility/): Try to book a visit using only your keyboard, then with your phone’s text at the largest size. You will find the biggest problems in ten minutes.
 - [How patients find a doctor](https://themedicalmarketing.agency/blog/physician-practice-discovery/): Most start with a symptom or a recommendation, then check insurance, distance, reviews and how soon they can be seen.
 - [How to plan marketing around your capacity](https://themedicalmarketing.agency/blog/plan-around-capacity/): Market the visits you have room for. Anything else buys a longer waitlist.
